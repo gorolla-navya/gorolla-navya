@@ -62,6 +62,7 @@ I enjoy exploring data, creating interactive dashboards, developing websites, an
 
 **6. Sales Decline Analysis**
 - A project focused on understanding sales decline and possible business improvement areas.
+- view : https://github.com/gorolla-navya/Sales-Decline-Analysis
 
 
 
