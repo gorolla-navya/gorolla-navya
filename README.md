@@ -51,6 +51,7 @@ I enjoy exploring data, creating interactive dashboards, developing websites, an
 
 **3. HR Analytics Dashboard**
 - An Excel-based dashboard for exploring HR-related information and workforce insights.
+- view : https://github.com/gorolla-navya/HR-Analytics-Dashboard
 
 **4. Sales Dashboard**
 - An interactive dashboard for exploring sales performance and business insights.
