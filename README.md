@@ -58,6 +58,7 @@ I enjoy exploring data, creating interactive dashboards, developing websites, an
 
 **5. Profit Dashboard**
 - A dashboard designed to present profit-related business insights.
+- view : https://github.com/gorolla-navya/Profit-Analysis-Dashboard
 
 **6. Sales Decline Analysis**
 - A project focused on understanding sales decline and possible business improvement areas.
