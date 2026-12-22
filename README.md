@@ -44,6 +44,7 @@ I enjoy exploring data, creating interactive dashboards, developing websites, an
 
 **1. Coffee Quality Analysis Dashboard**
 - An interactive Power BI dashboard for exploring coffee quality and defects.
+- view : https://github.com/gorolla-navya/Coffee-Quality-Analysis-Dashboard
 
 **2. MediScan Waiting Room Analysis**
 - A healthcare analytics project focused on waiting times, patient flow and capacity analysis.
